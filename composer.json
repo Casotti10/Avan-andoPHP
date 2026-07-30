@@ -1,0 +1,23 @@
+{
+    "name": "lucascasotti10/busca-cursos-alura",
+    "description": "Projetos que lista os cursos em sitw web da Alura",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Lucascasotti10\\BuscaCursosAlura\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lucas Casotti",
+            "email": "lucascasotti1@gmail.com"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^8.0",
+         "symfony/dom-crawler": "^7.2",
+        "symfony/css-selector": "^7.2"
+
+
+    }
+}
